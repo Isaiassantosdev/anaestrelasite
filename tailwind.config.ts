@@ -10,9 +10,10 @@ const config: Config = {
         rose: "#C9A6A6",
         ivory: "#F5F2EF",
         ink: "#2B2B2B",
+        muted: "#3C3734",
       },
       fontFamily: {
-        serif: ["var(--font-serif)", "Georgia", "serif"],
+        serif: ["var(--font-sans)", "system-ui", "sans-serif"],
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
       },
       boxShadow: {

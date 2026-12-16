@@ -9,16 +9,16 @@ export function QuotePanel({ compact = false }: { compact?: boolean }) {
       }`}
     >
       <Star className="pointer-events-none absolute -right-8 -top-8 h-44 w-44 text-white/10" />
-      <p className="relative flex items-center gap-3 text-xs font-medium uppercase tracking-[0.22em] text-rose">
+      <p className="relative flex items-center gap-3 text-sm font-medium uppercase tracking-[0.08em] text-ivory">
         <Star className="h-4 w-4" />
         {site.city}
       </p>
-      <blockquote className="relative mt-10 font-serif text-3xl font-medium italic leading-snug md:text-4xl">
+      <blockquote className="relative mt-10 font-serif text-3xl font-semibold leading-snug md:text-4xl">
         Por trás de cada benefício previdenciário, existe uma história de vida que merece ser respeitada.
       </blockquote>
       <div className="relative mt-10">
         <p className="font-serif text-2xl">{site.name}</p>
-        <p className="mt-1 text-sm text-rose">
+        <p className="mt-1 text-base text-ivory">
           {site.role} · {site.oab}
         </p>
       </div>

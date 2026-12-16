@@ -35,18 +35,18 @@ export default function ArtigosPage() {
           <div className="divide-y divide-rose/50 border-y border-rose/50">
             {articles.map((article) => (
               <article key={article.slug} className="grid gap-3 py-8 md:grid-cols-[220px_1fr] md:gap-12">
-                <p className="text-sm text-[#5E5854]">
+                <p className="text-sm text-muted">
                   {formatDate(article.date)}
-                  <span className="mx-2 text-rose">·</span>
+                  <span className="mx-2 text-muted">·</span>
                   {readingMinutes(article)} min de leitura
                 </p>
                 <div>
-                  <h2 className="font-serif text-3xl font-medium leading-tight text-wine md:text-4xl">
+                  <h2 className="font-serif text-3xl font-semibold leading-tight text-wine md:text-4xl">
                     <Link href={`/artigos/${article.slug}`} className="hover:text-wine-mid">
                       {article.title}
                     </Link>
                   </h2>
-                  <p className="mt-3 max-w-2xl leading-relaxed text-[#5E5854]">{article.excerpt}</p>
+                  <p className="mt-3 max-w-2xl leading-relaxed text-muted">{article.excerpt}</p>
                   <Link href={`/artigos/${article.slug}`} className="mt-4 inline-flex text-sm font-medium text-wine-mid hover:text-wine">
                     Ler artigo →
                   </Link>

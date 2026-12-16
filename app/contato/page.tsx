@@ -26,14 +26,14 @@ export default function ContatoPage() {
       <section className="py-14 md:py-20">
         <Container className="grid items-start gap-10 lg:grid-cols-[0.8fr_1.2fr]">
           <div className="rounded-[1.5rem] bg-white p-8 shadow-card">
-            <h2 className="font-serif text-3xl font-medium text-wine">{site.fullName}</h2>
+            <h2 className="font-serif text-3xl font-semibold text-wine">{site.fullName}</h2>
             <dl className="mt-6 space-y-4 text-sm">
               <div>
-                <dt className="text-xs uppercase tracking-[0.16em] text-wine-mid">OAB</dt>
+                <dt className="text-sm uppercase tracking-[0.06em] text-wine-mid">OAB</dt>
                 <dd className="mt-1">{site.oab}</dd>
               </div>
               <div>
-                <dt className="text-xs uppercase tracking-[0.16em] text-wine-mid">E-mail</dt>
+                <dt className="text-sm uppercase tracking-[0.06em] text-wine-mid">E-mail</dt>
                 <dd className="mt-1">
                   <a className="link" href={`mailto:${site.email}`}>
                     {site.email}
@@ -41,7 +41,7 @@ export default function ContatoPage() {
                 </dd>
               </div>
               <div>
-                <dt className="text-xs uppercase tracking-[0.16em] text-wine-mid">Instagram</dt>
+                <dt className="text-sm uppercase tracking-[0.06em] text-wine-mid">Instagram</dt>
                 <dd className="mt-1">
                   <a className="link" href={site.instagramUrl} target="_blank" rel="noopener noreferrer">
                     {site.instagram}
@@ -49,11 +49,11 @@ export default function ContatoPage() {
                 </dd>
               </div>
               <div>
-                <dt className="text-xs uppercase tracking-[0.16em] text-wine-mid">Cidade</dt>
+                <dt className="text-sm uppercase tracking-[0.06em] text-wine-mid">Cidade</dt>
                 <dd className="mt-1">{site.city}</dd>
               </div>
             </dl>
-            <p className="mt-6 text-sm leading-relaxed text-[#5E5854]">
+            <p className="mt-6 text-sm leading-relaxed text-muted">
               Prefere escolher um horário?{" "}
               <Link href="/agendamento" className="link">
                 Peça um agendamento

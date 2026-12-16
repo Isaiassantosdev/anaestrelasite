@@ -46,18 +46,18 @@ export default function SobrePage() {
         <Container className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
           <QuotePanel />
           <div className="max-w-xl lg:pt-4">
-            <p className="text-sm text-[#5E5854]">
-              {site.role} <span className="text-rose">|</span> {site.oab}
+            <p className="text-sm text-muted">
+              {site.role} <span className="text-muted">|</span> {site.oab}
             </p>
             <p className="mt-6 text-lg leading-relaxed text-ink">
               Minha missão é tornar o acesso aos direitos previdenciários mais claro e acessível, oferecendo
               atendimento humanizado, análise técnica e acompanhamento individualizado de cada caso.
             </p>
-            <p className="mt-5 text-base leading-relaxed text-[#4e4946]">
+            <p className="mt-5 text-base leading-relaxed text-ink">
               Acredito que, por trás de cada benefício previdenciário, existe uma história de vida que merece ser
               respeitada.
             </p>
-            <p className="mt-5 text-base leading-relaxed text-[#4e4946]">
+            <p className="mt-5 text-base leading-relaxed text-ink">
               O atendimento acontece em São Paulo e on-line, mediante agendamento. A primeira conversa serve para
               compreender a situação e os documentos. A partir daí, a orientação indica o caminho adequado, sem
               promessa de resultado.
@@ -75,12 +75,12 @@ export default function SobrePage() {
       </section>
       <section className="border-t border-rose/30 bg-white py-16 md:py-24">
         <Container>
-          <h2 className="font-serif text-4xl font-medium text-wine">O que orienta o trabalho</h2>
+          <h2 className="font-serif text-4xl font-semibold text-wine">O que orienta o trabalho</h2>
           <div className="mt-10 grid gap-5 md:grid-cols-2">
             {principios.map((item) => (
               <article key={item.title} className="rounded-[1.35rem] border border-rose/40 bg-ivory p-7">
                 <h3 className="font-serif text-3xl text-wine">{item.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#5E5854] md:text-base">{item.text}</p>
+                <p className="mt-3 text-sm leading-relaxed text-muted md:text-base">{item.text}</p>
               </article>
             ))}
           </div>

@@ -79,7 +79,7 @@ export function EmailForm({
 
   return (
     <form onSubmit={onSubmit} noValidate className="relative rounded-[1.5rem] bg-white p-6 shadow-card md:p-8">
-      {intro ? <p className="mb-6 text-sm leading-relaxed text-[#5E5854]">{intro}</p> : null}
+      {intro ? <p className="mb-6 text-sm leading-relaxed text-muted">{intro}</p> : null}
       <div className="grid gap-5">
         {fields.map((field) => (
           <label key={field.name} className="block text-sm">
@@ -124,7 +124,7 @@ export function EmailForm({
         ))}
       </div>
 
-      <label className="mt-5 flex items-start gap-3 text-sm leading-relaxed text-[#5E5854]">
+      <label className="mt-5 flex items-start gap-3 text-sm leading-relaxed text-muted">
         <input name="consent" type="checkbox" className="mt-1 h-4 w-4 accent-wine" />
         <span>
           Li a{" "}
@@ -150,7 +150,7 @@ export function EmailForm({
         {submitLabel}
       </button>
 
-      <p className="mt-4 text-xs leading-relaxed text-[#5E5854]">
+      <p className="mt-4 text-sm leading-relaxed text-muted">
         Ao enviar, seu aplicativo de e-mail abre com a mensagem para {site.email}. Este site não armazena o
         formulário. Evite detalhar dados de saúde na primeira mensagem. O envio não cria, por si só, relação
         advogado-cliente.

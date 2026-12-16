@@ -10,7 +10,7 @@ export function Portrait() {
         fill
         priority
         sizes="(min-width: 1024px) 480px, 100vw"
-        className="object-cover object-[center_15%]"
+        className="object-cover object-center"
       />
     </figure>
   );

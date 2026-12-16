@@ -10,22 +10,22 @@ export function Footer() {
       <Container className="grid gap-12 py-16 md:grid-cols-[1.3fr_0.8fr_0.9fr] md:py-20">
         <div>
           <p className="flex items-center gap-3 font-serif text-3xl">
-            <Star className="h-5 w-5 text-rose" />
+            <Star className="h-5 w-5 text-ivory" />
             {site.name}
           </p>
-          <p className="mt-2 text-sm uppercase tracking-[0.18em] text-rose">{site.practice}</p>
-          <p className="mt-6 max-w-sm text-sm leading-relaxed text-ivory/80">
+          <p className="mt-2 text-sm font-medium uppercase tracking-[0.08em] text-ivory">{site.practice}</p>
+          <p className="mt-6 max-w-sm text-base leading-relaxed text-ivory">
             Orientação e acompanhamento em direito previdenciário, com atendimento humanizado, presencial e on-line.
           </p>
-          <p className="mt-4 text-sm text-ivory/80">{site.oab}</p>
+          <p className="mt-4 text-base text-ivory">{site.oab}</p>
         </div>
 
         <div>
-          <p className="text-xs font-medium uppercase tracking-[0.18em] text-rose">Navegação</p>
-          <ul className="mt-4 space-y-2 text-sm">
+          <p className="text-sm font-semibold uppercase tracking-[0.08em] text-ivory">Navegação</p>
+          <ul className="mt-4 space-y-2 text-base">
             {nav.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="text-ivory/90 hover:text-white">
+                <Link href={item.href} className="underline decoration-white/40 underline-offset-4 hover:decoration-white">
                   {item.label}
                 </Link>
               </li>
@@ -34,26 +34,26 @@ export function Footer() {
         </div>
 
         <div>
-          <p className="text-xs font-medium uppercase tracking-[0.18em] text-rose">Contato</p>
-          <ul className="mt-4 space-y-2 text-sm text-ivory/90">
+          <p className="text-sm font-semibold uppercase tracking-[0.08em] text-ivory">Contato</p>
+          <ul className="mt-4 space-y-2 text-base">
             <li>
-              <a className="hover:text-white" href={`mailto:${site.email}`}>
+              <a className="underline decoration-white/40 underline-offset-4 hover:decoration-white" href={`mailto:${site.email}`}>
                 {site.email}
               </a>
             </li>
             <li>
-              <a className="hover:text-white" href={site.instagramUrl} target="_blank" rel="noopener noreferrer">
+              <a className="underline decoration-white/40 underline-offset-4 hover:decoration-white" href={site.instagramUrl} target="_blank" rel="noopener noreferrer">
                 {site.instagram}
               </a>
             </li>
             <li>{site.city}</li>
             <li>
-              <Link href="/agendamento" className="hover:text-white">
+              <Link href="/agendamento" className="underline decoration-white/40 underline-offset-4 hover:decoration-white">
                 Agendar atendimento
               </Link>
             </li>
             <li>
-              <Link href="/privacidade" className="hover:text-white">
+              <Link href="/privacidade" className="underline decoration-white/40 underline-offset-4 hover:decoration-white">
                 Política de privacidade
               </Link>
             </li>
@@ -62,8 +62,8 @@ export function Footer() {
       </Container>
       <div className="border-t border-white/10">
         <Container className="py-6">
-          <p className="max-w-4xl text-xs leading-relaxed text-ivory/70">{site.ethics}</p>
-          <p className="mt-4 text-xs text-ivory/70">
+          <p className="max-w-4xl text-sm leading-relaxed text-ivory">{site.ethics}</p>
+          <p className="mt-4 text-sm text-ivory">
             © {year} {site.name}. {site.oab}.
           </p>
         </Container>

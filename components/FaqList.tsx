@@ -16,7 +16,7 @@ export function FaqList({ items }: { items: Faq[] }) {
           </summary>
           <div className="max-w-3xl space-y-3 pb-5">
             {item.answer.split("\n\n").map((paragraph) => (
-              <p key={paragraph.slice(0, 32)} className="text-sm leading-relaxed text-[#5E5854] md:text-base">
+              <p key={paragraph.slice(0, 32)} className="text-sm leading-relaxed text-muted md:text-base">
                 {paragraph}
               </p>
             ))}

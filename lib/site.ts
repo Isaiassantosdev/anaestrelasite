@@ -19,7 +19,7 @@ export const site = {
   whatsappMessage:
     "Olá, gostaria de conversar sobre um atendimento em direito previdenciário.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
-  portrait: "/ana.png",
+  portrait: "/ana.jpg",
   description:
     "Advocacia previdenciária em São Paulo. Ana Estrela, OAB/SP 552.726, orienta segurados e beneficiários do INSS com atendimento humanizado, presencial e on-line.",
   ethics:

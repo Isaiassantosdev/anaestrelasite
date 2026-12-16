@@ -44,22 +44,22 @@ export default async function AreaPage({ params }: Props) {
       <section className="py-14 md:py-20">
         <Container className="grid gap-10 lg:grid-cols-[1fr_320px] lg:items-start">
           <div>
-            <p className="max-w-2xl text-base leading-relaxed text-[#4e4946] md:text-lg">{area.detail}</p>
+            <p className="max-w-2xl text-base leading-relaxed text-ink md:text-lg">{area.detail}</p>
             <div className="mt-8 rounded-[1.5rem] bg-white p-7 shadow-card md:p-9">
-              <h2 className="font-serif text-3xl font-medium text-wine">Como a orientação pode ajudar</h2>
+              <h2 className="font-serif text-3xl font-semibold text-wine">Como a orientação pode ajudar</h2>
               <ul className="mt-6 space-y-3">
                 {area.topics.map((topic) => (
-                  <li key={topic} className="flex gap-3 text-[15px] leading-relaxed text-ink">
+                  <li key={topic} className="flex gap-3 text-base leading-relaxed text-ink">
                     <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-wine-mid" aria-hidden="true" />
                     <span>{topic.replace(/\.$/, "")}</span>
                   </li>
                 ))}
               </ul>
             </div>
-            <p className="mt-8 max-w-2xl text-sm leading-relaxed text-[#5E5854]">{site.ethics}</p>
+            <p className="mt-8 max-w-2xl text-sm leading-relaxed text-muted">{site.ethics}</p>
           </div>
           <aside className="h-fit rounded-[1.5rem] bg-wine p-8 text-ivory lg:sticky lg:top-24">
-            <h2 className="font-serif text-3xl font-medium leading-tight">Fale sobre este tema</h2>
+            <h2 className="font-serif text-3xl font-semibold leading-tight">Fale sobre este tema</h2>
             <p className="mt-3 text-sm leading-relaxed text-ivory/80">
               Atendimento presencial e on-line, mediante agendamento. A conversa é individual e não antecipa resultado.
             </p>
@@ -69,7 +69,7 @@ export default async function AreaPage({ params }: Props) {
             >
               Entre em contato
             </Link>
-            <Link href="/agendamento" className="mt-4 block text-sm text-rose underline-offset-4 hover:underline">
+            <Link href="/agendamento" className="mt-4 block text-base text-ivory underline decoration-white/50 underline-offset-4 hover:decoration-white">
               Agendar atendimento
             </Link>
           </aside>
@@ -77,7 +77,7 @@ export default async function AreaPage({ params }: Props) {
       </section>
       <section className="border-t border-rose/30 py-14 md:py-20">
         <Container>
-          <h2 className="font-serif text-3xl font-medium text-wine md:text-4xl">Outras áreas</h2>
+          <h2 className="font-serif text-3xl font-semibold text-wine md:text-4xl">Outras áreas</h2>
           <div className="mt-8 grid gap-5 md:grid-cols-3">
             {related.map((item) => (
               <AreaCard key={item.slug} area={item} />

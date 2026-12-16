@@ -38,8 +38,8 @@ export function AreaCard({ area }: { area: Area }) {
     >
       <Icon className="h-8 w-8 text-wine-mid" strokeWidth={1.4} aria-hidden="true" />
       <h3 className="mt-5 font-sans text-[1.2rem] font-semibold leading-snug text-wine">{area.cardTitle}</h3>
-      <p className="mt-3 max-w-xs text-[15px] leading-relaxed text-[#6a645f]">{area.summary}</p>
-      <span className="mt-auto pt-8 text-[15px] font-medium text-wine-mid transition group-hover:text-wine">
+      <p className="mt-3 max-w-xs text-base leading-relaxed text-muted">{area.summary}</p>
+      <span className="mt-auto pt-8 text-base font-semibold text-wine underline decoration-wine/30 underline-offset-4">
         Saiba mais →
       </span>
     </Link>

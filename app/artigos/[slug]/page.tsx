@@ -35,7 +35,7 @@ export default async function ArticlePage({ params }: Props) {
   return (
     <article className="py-14 md:py-20">
       <Container size="narrow">
-        <nav aria-label="Trilha" className="text-sm text-[#5E5854]">
+        <nav aria-label="Trilha" className="text-sm text-muted">
           <Link href="/" className="hover:text-wine">
             Início
           </Link>
@@ -46,27 +46,27 @@ export default async function ArticlePage({ params }: Props) {
             Artigos e informações
           </Link>
         </nav>
-        <p className="mt-8 text-sm text-[#5E5854]">
+        <p className="mt-8 text-sm text-muted">
           {date}
-          <span className="mx-2 text-rose">·</span>
+          <span className="mx-2 text-muted">·</span>
           {readingMinutes(article)} min de leitura
         </p>
-        <h1 className="mt-4 font-serif text-4xl font-medium leading-[1.12] text-wine md:text-5xl">{article.title}</h1>
-        <p className="mt-6 border-l-2 border-rose pl-4 text-sm leading-relaxed text-[#5E5854]">
+        <h1 className="mt-4 font-serif text-4xl font-semibold leading-snug text-wine md:text-5xl">{article.title}</h1>
+        <p className="mt-6 border-l-2 border-rose pl-4 text-sm leading-relaxed text-muted">
           Texto informativo. Ele não substitui a análise do seu caso e não promete resultado.
         </p>
         <div className="mt-10">
           {article.blocks.map((block, index) => {
             if (block.type === "h2") {
               return (
-                <h2 key={index} className="mt-10 font-serif text-3xl font-medium text-wine">
+                <h2 key={index} className="mt-10 font-serif text-3xl font-semibold text-wine">
                   {block.text}
                 </h2>
               );
             }
             if (block.type === "ul") {
               return (
-                <ul key={index} className="mt-4 space-y-2 pl-5 text-base leading-relaxed text-[#3f3a38]">
+                <ul key={index} className="mt-4 space-y-2 pl-5 text-base leading-relaxed text-ink">
                   {block.items.map((item) => (
                     <li key={item} className="list-disc">
                       {item}
@@ -76,14 +76,14 @@ export default async function ArticlePage({ params }: Props) {
               );
             }
             return (
-              <p key={index} className="mt-4 text-base leading-relaxed text-[#3f3a38] md:text-[1.05rem]">
+              <p key={index} className="mt-4 text-base leading-relaxed text-ink md:text-[1.05rem]">
                 {block.text}
               </p>
             );
           })}
         </div>
         {area ? (
-          <p className="mt-10 text-sm leading-relaxed text-[#5E5854]">
+          <p className="mt-10 text-sm leading-relaxed text-muted">
             Tema relacionado:{" "}
             <Link href={`/areas/${area.slug}`} className="link">
               {area.cardTitle}
@@ -91,7 +91,7 @@ export default async function ArticlePage({ params }: Props) {
             .
           </p>
         ) : null}
-        <p className="mt-6 text-xs leading-relaxed text-[#5E5854]">{site.ethics}</p>
+        <p className="mt-6 text-sm leading-relaxed text-muted">{site.ethics}</p>
         <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-rose/50 pt-8">
           <Link href="/artigos" className="text-sm font-medium text-wine-mid hover:text-wine">
             ← Todos os artigos

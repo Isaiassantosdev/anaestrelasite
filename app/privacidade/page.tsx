@@ -90,9 +90,9 @@ export default function PrivacidadePage() {
         <Container size="narrow" className="space-y-10">
           {sections.map((section) => (
             <section key={section.title}>
-              <h2 className="font-serif text-3xl font-medium text-wine">{section.title}</h2>
+              <h2 className="font-serif text-3xl font-semibold text-wine">{section.title}</h2>
               {section.paragraphs.map((paragraph) => (
-                <p key={paragraph.slice(0, 40)} className="mt-4 text-base leading-relaxed text-[#3f3a38]">
+                <p key={paragraph.slice(0, 40)} className="mt-4 text-base leading-relaxed text-ink">
                   {paragraph}
                 </p>
               ))}

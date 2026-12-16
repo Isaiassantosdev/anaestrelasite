@@ -48,7 +48,7 @@ export function Header() {
           <Star className="h-5 w-5 shrink-0 text-wine" />
           <span className="min-w-0">
             <span className="block font-serif text-[1.35rem] leading-none text-ink">{site.name}</span>
-            <span className="mt-1 block text-[10px] font-medium uppercase tracking-[0.18em] text-wine-mid">
+            <span className="mt-1 block text-sm font-medium uppercase tracking-[0.08em] text-wine">
               {site.practice}
             </span>
           </span>
@@ -61,7 +61,7 @@ export function Header() {
               href={item.href}
               aria-current={active(item.href) ? "page" : undefined}
               className={`whitespace-nowrap py-2 text-[13.5px] transition hover:text-wine ${
-                active(item.href) ? "font-medium text-wine" : "text-ink/80"
+                active(item.href) ? "font-semibold text-wine" : "text-ink"
               }`}
             >
               {item.label}
@@ -102,9 +102,9 @@ export function Header() {
               </li>
             ))}
           </ul>
-          <p className="mt-10 text-sm text-[#5E5854]">
+          <p className="mt-10 text-sm text-muted">
             {site.oab}
-            <span className="mx-2 text-rose">·</span>
+            <span className="mx-2 text-muted">·</span>
             {site.city}
           </p>
         </nav>

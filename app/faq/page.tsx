@@ -27,8 +27,8 @@ export default function FaqPage() {
         <Container size="narrow">
           <FaqList items={faqs} />
           <div className="mt-12 rounded-[1.5rem] bg-white p-8 shadow-card">
-            <h2 className="font-serif text-3xl font-medium text-wine">Sua pergunta ficou de fora?</h2>
-            <p className="mt-3 text-sm leading-relaxed text-[#5E5854]">
+            <h2 className="font-serif text-3xl font-semibold text-wine">Sua pergunta ficou de fora?</h2>
+            <p className="mt-3 text-sm leading-relaxed text-muted">
               Escreva pelo formulário. A mensagem abre uma conversa. Ela não substitui a análise dos documentos.
             </p>
             <Link href="/contato" className="mt-6 inline-flex rounded-full bg-wine px-6 py-3 text-sm font-medium text-ivory hover:bg-wine-mid">

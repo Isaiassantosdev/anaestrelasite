@@ -29,7 +29,7 @@ export default function AreasPage() {
               <AreaCard key={area.slug} area={area} />
             ))}
           </div>
-          <p className="mx-auto mt-12 max-w-2xl text-center text-sm leading-relaxed text-[#5E5854]">
+          <p className="mx-auto mt-12 max-w-2xl text-center text-sm leading-relaxed text-muted">
             Cada página descreve o tipo de orientação. A viabilidade do pedido depende dos requisitos legais e dos documentos do caso.
           </p>
         </Container>
